@@ -217,10 +217,13 @@ dialog#privacyDlg .btns{margin-top:20px}
 <select class="w-full" id="applyPos" name="応募ポジション" required="">
 <option value="">選択してください</option>
 <option data-slug="investment-front" value="投資フロントメンバー／中小企業投資事業">投資フロントメンバー／中小企業投資事業</option>
+<option data-slug="value-up" data-title="事業承継先企業のバリューアップ担当" data-div="正社員" value="事業承継先企業のバリューアップ担当（正社員）">事業承継先企業のバリューアップ担当（正社員）</option>
 <option data-slug="craftsman" value="革職人／革製品OEM事業">革職人／革製品OEM事業</option>
-<option data-slug="production-manager" value="生産管理／革製品OEM事業">生産管理／革製品OEM事業</option>
-<option data-slug="marketing" value="マーケティング／革製品OEM事業">マーケティング／革製品OEM事業</option>
-<option data-slug="inspection-cutting" value="検品・裁断スタッフ（パート社員）／革製品OEM事業">検品・裁断スタッフ（パート社員）／革製品OEM事業</option>
+<option data-slug="new-business" data-title="新規事業責任者" data-div="正社員" value="新規事業責任者（正社員）">新規事業責任者（正社員）</option>
+<option data-slug="authentication" data-title="真贋鑑定担当" data-div="正社員" value="真贋鑑定担当（正社員）">真贋鑑定担当（正社員）</option>
+<option data-slug="marketing" data-title="Growth &amp; Marketing Specialist" data-div="正社員・業務委託" value="Growth &amp; Marketing Specialist（正社員・業務委託）">Growth &amp; Marketing Specialist（正社員・業務委託）</option>
+<option data-slug="sns" data-title="SNS運用担当" data-div="正社員" value="SNS運用担当（正社員）">SNS運用担当（正社員）</option>
+<option data-slug="pr" data-title="広報／PR担当" data-div="業務委託" value="広報／PR担当（業務委託）">広報／PR担当（業務委託）</option>
 </select>
 </div>
 </div>
@@ -496,12 +499,12 @@ dialog#privacyDlg .btns{margin-top:20px}
   function syncJob() {
     const o = sel.selectedOptions[0];
     const has = o && o.value;
-    const name = has ? o.textContent.split('／')[0].split(' / ')[0].trim() : defTitle;
+    const name = has ? (o.dataset.title || o.textContent.split('／')[0].split(' / ')[0]).trim() : defTitle;
     jobTitle.textContent = name;
     barTitle.textContent = has ? barPattern.replace('%s', name) : defTitle;
     const chips = $('#jobChips');
     if (has) {
-      const div = o.textContent.includes('／') ? o.textContent.split('／')[1] : o.textContent.split(' / ')[1];
+      const div = o.dataset.title ? o.dataset.div : o.textContent.includes('／') ? o.textContent.split('／')[1] : o.textContent.split(' / ')[1];
       $('#jobChipDiv').textContent = (div || '').trim();
       chips.hidden = !div;
       $('#backToJob').href = './job-' + o.dataset.slug ;

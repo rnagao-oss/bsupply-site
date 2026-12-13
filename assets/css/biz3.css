@@ -23,7 +23,7 @@
   --b3-ease: cubic-bezier(.19, 1, .22, 1);
   --b3-max: 1280px;
   --b3-gutter: clamp(1.25rem, 4.2vw, 4.5rem);
-  --b3-r: 12px;
+  --b3-r: 0px;
   --b3-sec: clamp(5.5rem, 9vw, 9rem);
   --b3-dur: .9s;
 }
@@ -151,7 +151,7 @@ html.js .b3-flow:not(.in)::before { transform: scaleX(0); }
 /* ---------- 比較表（自社の列を浮かせる・Chatwork型） ---------- */
 .b3-cmp { display: grid; grid-template-columns: minmax(8rem, .8fr) minmax(0, 1.25fr) repeat(var(--others, 3), minmax(0, 1fr)); column-gap: .6rem; margin-top: 1.4rem; }
 .b3-cmp-col { display: grid; grid-row: 1 / -1; grid-template-rows: subgrid; }
-.b3-cmp-h { display: flex; flex-direction: column; justify-content: flex-end; gap: .35rem; min-height: 5.2rem; padding: 1.1rem 1.2rem; border-radius: 10px 10px 0 0; background: var(--b3-soft-2); }
+.b3-cmp-h { display: flex; flex-direction: column; justify-content: flex-end; gap: .35rem; min-height: 5.2rem; padding: 1.1rem 1.2rem; border-radius: 0; background: var(--b3-soft-2); }
 .b3-cmp-labels .b3-cmp-h { background: none; }
 .b3-cmp-name { font-weight: 700; font-size: .98rem; }
 .b3-cmp-tag { font: 500 .7rem/1 var(--b3-en); letter-spacing: .1em; color: rgba(255,255,255,.7); }
@@ -159,12 +159,12 @@ html.js .b3-flow:not(.in)::before { transform: scaleX(0); }
 .b3-cmp-c { display: flex; align-items: center; gap: .7rem; min-height: 4.6rem; padding: .9rem 1.1rem; font-size: .88rem; line-height: 1.6; color: var(--b3-ink-2); }
 .b3-cmp-c p, .b3-cmp-l { margin: 0; }
 .b3-cmp-labels .b3-cmp-l:nth-child(even), .b3-cmp-col:not(.b3-cmp-labels):not(.is-us) .b3-cmp-c:nth-child(even) { background: var(--b3-soft); }
-.b3-cmp-labels .b3-cmp-l:nth-child(even) { border-radius: 8px 0 0 8px; }
-.b3-cmp-col.is-us { position: relative; z-index: 1; margin-top: -1.4rem; background: #fff; border-radius: 12px; box-shadow: 0 0 0 2px var(--b3-ink), 0 26px 50px -30px rgba(15,15,14,.5); }
-.b3-cmp-col.is-us .b3-cmp-h { background: var(--b3-ink); color: #fff; padding-top: 1.6rem; border-radius: 12px 12px 0 0; }
+.b3-cmp-labels .b3-cmp-l:nth-child(even) { border-radius: 0; }
+.b3-cmp-col.is-us { position: relative; z-index: 1; margin-top: -1.4rem; background: #fff; border-radius: 0; box-shadow: 0 0 0 2px var(--b3-ink), 0 26px 50px -30px rgba(15,15,14,.5); }
+.b3-cmp-col.is-us .b3-cmp-h { background: var(--b3-ink); color: #fff; padding-top: 1.6rem; border-radius: 0; }
 .b3-cmp-col.is-us .b3-cmp-name { font-size: 1.22rem; }
 .b3-cmp-col.is-us .b3-cmp-c { color: var(--b3-ink); font-weight: 700; }
-.b3-cmp-col.is-us .b3-cmp-c:last-child { border-radius: 0 0 12px 12px; }
+.b3-cmp-col.is-us .b3-cmp-c:last-child { border-radius: 0; }
 .b3-mk { position: relative; flex: none; width: 18px; height: 18px; }
 .b3-mk-a { border-radius: 50%; box-shadow: inset 0 0 0 2px var(--b3-ink); }
 .b3-mk-a::after { content: ""; position: absolute; inset: 5px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--b3-ink); }
@@ -185,7 +185,7 @@ html.js .in .b3-cmp-col.is-us, html.js .b3-cmp-col.is-us.in { transform: none; o
 /* ---------- 足し算の図（持つもの＋加えるもの＝目指す姿） ---------- */
 .b3-sum { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr); gap: 12px; align-items: stretch; }
 .b3-sum-part { display: flex; flex-direction: column; gap: 1rem; padding: clamp(1.6rem, 2.6vw, 2.3rem); border-radius: var(--b3-r); background: var(--b3-soft); }
-.b3-sum-part .b3-tile-list li { background: #fff; border-radius: 8px; padding: .75rem 1rem; }
+.b3-sum-part .b3-tile-list li { background: #fff; border-radius: 0; padding: .75rem 1rem; }
 .b3-sum-part .b3-tile-list li::before { content: none; }
 .b3-sum-op { display: grid; place-items: center; width: 2.6rem; font: 500 2rem/1 var(--b3-en); color: var(--b3-muted); }
 .b3-sum-result { display: flex; flex-direction: column; justify-content: center; gap: .8rem; padding: clamp(1.6rem, 2.6vw, 2.3rem); border-radius: var(--b3-r); background: var(--b3-ink); color: #fff; }
@@ -497,7 +497,7 @@ html:lang(en) .b3-mission-copy h1 { font-family: var(--b3-en); font-weight: 500;
 .b3-vs-item { display: flex; align-items: center; gap: 1.1rem; padding: 1.2rem 1.2rem 1.2rem 0; }
 .b3-vs-no { font: 500 1.7rem/1 var(--b3-en); letter-spacing: -.02em; color: rgba(255,255,255,.32); }
 .b3-vs-item p { font-size: .98rem; font-weight: 700; line-height: 1.5; }
-.b3-vs-cell { display: flex; align-items: center; padding: 1.2rem 1.4rem; border-radius: 10px; background: rgba(255,255,255,.045); color: rgba(255,255,255,.72); }
+.b3-vs-cell { display: flex; align-items: center; padding: 1.2rem 1.4rem; border-radius: 0; background: rgba(255,255,255,.045); color: rgba(255,255,255,.72); }
 .b3-vs-cell p { font-size: .9rem; line-height: 1.8; }
 .b3-vs-cell.is-us { background: rgba(255,255,255,.11); color: #fff; }
 .b3-vs-cell.is-us p { font-weight: 600; }
@@ -530,9 +530,9 @@ html:lang(en) .b3-mission-copy h1 { font-family: var(--b3-en); font-weight: 500;
 .b3-ft-panel { padding: clamp(1.5rem, 2.4vw, 2.2rem); border-radius: var(--b3-r); background: var(--b3-soft); }
 .b3-ft-panel-h { margin-bottom: 1rem; font-size: .8rem; font-weight: 700; letter-spacing: .06em; color: var(--b3-muted); }
 .b3-ft-steps { display: grid; gap: 8px; counter-reset: none; }
-.b3-ft-steps li { display: flex; align-items: center; gap: .9rem; padding: .85rem 1.1rem; border-radius: 10px; background: #fff; font-size: .93rem; font-weight: 600; }
+.b3-ft-steps li { display: flex; align-items: center; gap: .9rem; padding: .85rem 1.1rem; border-radius: 0; background: #fff; font-size: .93rem; font-weight: 600; }
 .b3-ft-steps li span { flex: none; white-space: nowrap; font: 500 .78rem/1 var(--b3-en); letter-spacing: .08em; color: var(--b3-muted); }
-.b3-ft-panel .b3-tile-list li { padding: .85rem 1.1rem; border-radius: 10px; background: #fff; }
+.b3-ft-panel .b3-tile-list li { padding: .85rem 1.1rem; border-radius: 0; background: #fff; }
 
 /* 価格帯：ボタン2つ */
 .b3-price-band .b3-lp-actions { margin-top: 0; }
@@ -550,10 +550,10 @@ html:lang(en) .b3-mission-copy h1 { font-family: var(--b3-en); font-weight: 500;
 .b3-tb-c { display: flex; align-items: center; gap: .7rem; padding: .9rem 1.1rem; font-size: .86rem; line-height: 1.6; color: var(--b3-ink-2); }
 .b3-tb-c p, .b3-tb-l { margin: 0; }
 .b3-tb-labels .b3-tb-l:nth-child(even), .b3-tb-col:not(.is-us) .b3-tb-c:nth-child(even) { background: var(--b3-soft); }
-.b3-tb-col:nth-child(2) .b3-tb-h { border-radius: 10px 0 0 0; }
-.b3-tb-col:last-child .b3-tb-h { border-radius: 0 10px 0 0; }
-.b3-tb-col.is-us { position: relative; z-index: 1; margin: -.9rem 0 -.9rem; padding-bottom: .9rem; background: #fff; border-radius: 12px; box-shadow: 0 0 0 2px var(--b3-ink), 0 22px 40px -28px rgba(15,15,14,.45); }
-.b3-tb-col.is-us .b3-tb-h { padding-top: 1.3rem; border-radius: 12px 12px 0 0; background: var(--b3-ink); color: #fff; }
+.b3-tb-col:nth-child(2) .b3-tb-h { border-radius: 0; }
+.b3-tb-col:last-child .b3-tb-h { border-radius: 0; }
+.b3-tb-col.is-us { position: relative; z-index: 1; margin: -.9rem 0 -.9rem; padding-bottom: .9rem; background: #fff; border-radius: 0; box-shadow: 0 0 0 2px var(--b3-ink), 0 22px 40px -28px rgba(15,15,14,.45); }
+.b3-tb-col.is-us .b3-tb-h { padding-top: 1.3rem; border-radius: 0; background: var(--b3-ink); color: #fff; }
 .b3-tb-col.is-us .b3-tb-name { font-size: 1.12rem; }
 .b3-tb-col.is-us .b3-tb-c { color: var(--b3-ink); font-weight: 700; }
 .b3-tb-c:nth-child(even) .b3-mk-c::before { background: var(--b3-soft); }
@@ -605,9 +605,9 @@ html:lang(en) .b3-tile--ink .b3-lp-price strong { font-size: clamp(1.5rem, 1.9vw
 
 /* 比較表（投資・NYC型）：3本の列カード。黒地。記号は語の後ろ */
 .b3-nyc { display: grid; grid-template-columns: minmax(12rem, .9fr) repeat(3, minmax(0, 1fr)); grid-template-rows: auto repeat(7, minmax(5.2rem, auto)); gap: 12px; margin-top: clamp(2rem, 3.5vw, 3rem); }
-.b3-nyc-col { display: grid; grid-row: 1 / -1; grid-template-rows: subgrid; border-radius: 16px; background: rgba(255,255,255,.05); }
+.b3-nyc-col { display: grid; grid-row: 1 / -1; grid-template-rows: subgrid; border-radius: 0; background: rgba(255,255,255,.05); }
 .b3-nyc-labels { background: none; }
-.b3-nyc-h { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .3rem; min-height: 5.6rem; padding: 1.2rem 1rem; border-radius: 16px 16px 0 0; background: rgba(255,255,255,.1); text-align: center; }
+.b3-nyc-h { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .3rem; min-height: 5.6rem; padding: 1.2rem 1rem; border-radius: 0; background: rgba(255,255,255,.1); text-align: center; }
 .b3-nyc-labels .b3-nyc-h { background: none; }
 .b3-nyc-h strong { font-size: 1.1rem; font-weight: 700; color: #fff; }
 .b3-nyc-tag { font-size: .7rem; letter-spacing: .08em; color: rgba(255,255,255,.65); }
@@ -622,7 +622,7 @@ html:lang(en) .b3-tile--ink .b3-lp-price strong { font-size: clamp(1.5rem, 1.9vw
 .b3-nyc-col.is-us .b3-nyc-c { color: #fff; }
 .b3-nyc-col.is-us .b3-nyc-c p { font-weight: 700; }
 .b3-nyc-col:not(.b3-nyc-labels) .b3-nyc-c:nth-child(odd) { background: rgba(255,255,255,.03); }
-.b3-nyc-col .b3-nyc-c:last-child { border-radius: 0 0 16px 16px; }
+.b3-nyc-col .b3-nyc-c:last-child { border-radius: 0; }
 .b3-nyc .b3-mk { width: 16px; height: 16px; }
 .b3-nyc .b3-mk-a, .b3-nyc-legend .b3-mk-a { box-shadow: inset 0 0 0 2px #fff; }
 .b3-nyc .b3-mk-a::after, .b3-nyc-legend .b3-mk-a::after { inset: 4.5px; box-shadow: inset 0 0 0 2px #fff; }
@@ -639,8 +639,8 @@ html:lang(en) .b3-tile--ink .b3-lp-price strong { font-size: clamp(1.5rem, 1.9vw
 @media (max-width: 960px) {
   /* NYC と同じく、スマホでも3列を横に並べたまま縮める（縦に積まない） */
   .b3-nyc { grid-template-columns: 4.6rem repeat(3, minmax(0, 1fr)); grid-template-rows: auto repeat(7, minmax(4.4rem, auto)); gap: 5px; margin-inline: calc(-1 * var(--b3-gutter) + 10px); }
-  .b3-nyc-col { border-radius: 12px; }
-  .b3-nyc-h { min-height: 3.6rem; padding: .7rem .3rem; border-radius: 12px 12px 0 0; }
+  .b3-nyc-col { border-radius: 0; }
+  .b3-nyc-h { min-height: 3.6rem; padding: .7rem .3rem; border-radius: 0; }
   .b3-nyc-h strong { font-size: .78rem; line-height: 1.3; }
   .b3-nyc-col.is-us .b3-nyc-h strong { font-size: .9rem; }
   .b3-nyc-tag { display: none; }
@@ -653,7 +653,7 @@ html:lang(en) .b3-tile--ink .b3-lp-price strong { font-size: clamp(1.5rem, 1.9vw
   .b3-nyc .b3-mk { width: 13px; height: 13px; }
   .b3-nyc .b3-mk-a::after { inset: 3.5px; }
   .b3-nyc .b3-mk-d::before, .b3-nyc .b3-mk-d::after { width: 13px; }
-  .b3-nyc-col .b3-nyc-c:last-child { border-radius: 0 0 12px 12px; }
+  .b3-nyc-col .b3-nyc-c:last-child { border-radius: 0; }
   .b3-nyc-legend { justify-content: flex-start; gap: .4rem 1rem; }
   .b3-nyc-legend > div { font-size: .72rem; }
 }
@@ -673,9 +673,9 @@ html:lang(en) .b3-tile--ink .b3-lp-price strong { font-size: clamp(1.5rem, 1.9vw
 .b3-ch-x { font-size: 13px; fill: var(--b3-muted); }
 .b3-ch-seg { font-size: 13px; font-weight: 600; }
 .b3-ch-segv { font-size: 12px; font-weight: 700; }
-.b3-ch-svg--stack { border-radius: 6px; }
+.b3-ch-svg--stack { border-radius: 0; }
 .b3-ch-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.b3-ch-stats > div { padding: .8rem 1rem; border-radius: 10px; background: var(--b3-soft); }
+.b3-ch-stats > div { padding: .8rem 1rem; border-radius: 0; background: var(--b3-soft); }
 .b3-ch-stats dt { font-size: .72rem; color: var(--b3-muted); }
 .b3-ch-stats dd { margin-top: .15rem; font-size: 1.35rem; font-weight: 700; letter-spacing: -.01em; }
 .b3-ch-src { font-size: .78rem; line-height: 1.6; color: var(--b3-muted); }
@@ -755,7 +755,7 @@ html.js .b3-lp.in .b3-lp-badge, html.js .in .b3-lp-badge, html.js body:not(.x) .
 .b3-pain-ic { display: grid; place-items: center; width: 3.2rem; height: 3.2rem; border-radius: 50%; background: var(--b3-ink); color: #fff; }
 .b3-pain-item p { font-size: 1.02rem; font-weight: 700; line-height: 1.7; }
 .b3-pain-lead { margin-top: clamp(1.6rem, 2.6vw, 2.4rem); font-size: clamp(1.05rem, 1.5vw, 1.3rem); font-weight: 700; text-align: center; }
-.b3-ft-ic { display: grid; place-items: center; width: 3.4rem; height: 3.4rem; margin-top: 1.2rem; border-radius: 12px; background: var(--b3-soft); }
+.b3-ft-ic { display: grid; place-items: center; width: 3.4rem; height: 3.4rem; margin-top: 1.2rem; border-radius: 0; background: var(--b3-soft); }
 .b3-ft-ic + h3 { margin-top: .9rem; }
 .b3-price-points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
 .b3-price-points li { display: flex; align-items: flex-start; gap: 1rem; padding: 1.3rem 1.4rem; border-radius: var(--b3-r); background: var(--b3-soft); }

@@ -83,7 +83,7 @@
 .iv-pyr-lv.lv1 { width: 34%; clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%); }
 .iv-pyr-lv.lv2 { width: 66%; clip-path: polygon(16% 0, 84% 0, 100% 100%, 0 100%); }
 .iv-pyr-lv.lv3 { width: 100%; height: 132px; clip-path: polygon(11% 0, 89% 0, 100% 100%, 0 100%); background: var(--acc-tint); }
-.iv-pyr-band { position: absolute; right: -2%; bottom: 128px; transform: translateY(50%); background: var(--acc); color: #fff; border-radius: 10px; padding: .7rem 1rem; box-shadow: 0 10px 24px -14px rgba(15,15,14,.5); }
+.iv-pyr-band { position: absolute; right: -2%; bottom: 128px; transform: translateY(50%); background: var(--acc); color: #fff; border-radius: 0; padding: .7rem 1rem; box-shadow: 0 10px 24px -14px rgba(15,15,14,.5); }
 .iv-pyr-band-h { margin: 0; font-size: .74rem; letter-spacing: .06em; opacity: .85; max-width: none; }
 .iv-pyr-band-p { margin: .15rem 0 0; font-weight: 700; font-size: .95rem; max-width: none; }
 .iv-pyr .dg-note { margin-top: 1rem; }

@@ -81,14 +81,14 @@
 .b3 .b3-vt-c .b3-mk { order: -1; flex: none; }
 .b3 .b3-vt-c p { font-size: .92rem; line-height: 1.6; overflow-wrap: break-word; }
 .b3 .b3-vt-c .nowrap { white-space: normal; }
-.b3 .b3-vt-th { min-height: 4.4rem; border-radius: 12px 12px 0 0; background: rgba(255,255,255,.12); color: #fff; box-shadow: none; }
+.b3 .b3-vt-th { min-height: 4.4rem; border-radius: 0; background: rgba(255,255,255,.12); color: #fff; box-shadow: none; }
 .b3 .b3-vt-th strong { font-size: 1.05rem; font-weight: 700; }
 .b3 .b3-vt-c.is-us { color: #fff; background: rgba(255,106,26,.14); box-shadow: inset 2px 0 0 var(--b3-acc), inset -2px 0 0 var(--b3-acc), 0 1px 0 rgba(255,106,26,.4); }
 .b3 .b3-vt-c.is-us p { font-weight: 700; }
 .b3 .b3-vt-th.is-us { background: var(--b3-acc); color: var(--b3-ink); box-shadow: none; }
 .b3 .b3-vt-th.is-us strong { font-size: 1.3rem; }
 .b3 .b3-vt-row:last-child .b3-vt-c { box-shadow: 0 1px 0 rgba(255,255,255,.16); }
-.b3 .b3-vt-row:last-child .b3-vt-c.is-us { border-radius: 0 0 12px 12px; box-shadow: inset 2px 0 0 var(--b3-acc), inset -2px 0 0 var(--b3-acc), inset 0 -2px 0 var(--b3-acc); }
+.b3 .b3-vt-row:last-child .b3-vt-c.is-us { border-radius: 0; box-shadow: inset 2px 0 0 var(--b3-acc), inset -2px 0 0 var(--b3-acc), inset 0 -2px 0 var(--b3-acc); }
 .b3 .b3-vt .b3-mk { width: 16px; height: 16px; }
 .b3 .b3-vt .b3-mk-a { box-shadow: inset 0 0 0 2px rgba(255,255,255,.9); }
 .b3 .b3-vt .b3-mk-a::after { inset: 4.5px; box-shadow: inset 0 0 0 2px rgba(255,255,255,.9); }
@@ -105,7 +105,7 @@
   .b3 .b3-vt-c { gap: .3rem; min-height: 4.4rem; padding: .55rem .3rem; }
   .b3 .b3-vt-c { min-width: 0; }
   .b3 .b3-vt-c p { align-self: stretch; min-width: 0; font-size: .66rem; line-height: 1.45; word-break: normal; line-break: auto; overflow-wrap: anywhere; }
-  .b3 .b3-vt-th { min-height: 3.4rem; border-radius: 10px 10px 0 0; padding: .6rem .2rem; }
+  .b3 .b3-vt-th { min-height: 3.4rem; border-radius: 0; padding: .6rem .2rem; }
   .b3 .b3-vt-th strong { font-size: .78rem; line-height: 1.3; }
   .b3 .b3-vt-th.is-us strong { font-size: .9rem; }
   .b3 .b3-vt .b3-mk { width: 13px; height: 13px; }
@@ -125,14 +125,14 @@
   .b3 .b3-vx-note { display: block; }
   /* スマホ：ピラミッドをやめ、3段の帯にする。B supplyの投資領域は、オレンジの枠・薄い面・見出しタグで囲む */
   .b3 .b3-bars { display: grid; gap: 10px; margin: .4rem 0 0; }
-  .b3 .b3-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.05rem 1.1rem; border-radius: 12px; background: var(--b3-ink); color: #fff; }
+  .b3 .b3-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.05rem 1.1rem; border-radius: 0; background: var(--b3-ink); color: #fff; }
   .b3 .b3-bar p { margin: 0; }
   .b3 .b3-bar small { display: block; margin-top: .3rem; font-size: .72rem; font-weight: 400; letter-spacing: .06em; opacity: .7; }
   .b3 .b3-bar-n { font-size: 1.1rem; font-weight: 700; line-height: 1.3; }
   .b3 .b3-bar-v { font-size: 1.35rem; font-weight: 700; line-height: 1.2; text-align: right; letter-spacing: -.01em; }
   .b3 .b3-bar--l { background: #e4e3dd; color: var(--b3-ink); }
-  .b3 .b3-bar-grp { display: grid; gap: 8px; padding: 0 8px 8px; border-radius: 16px; background: rgba(255,106,26,.1); box-shadow: inset 0 0 0 2px var(--b3-acc); }
-  .b3 .b3-bar-tag { justify-self: start; margin: -1px 0 2px -8px; padding: .5rem .9rem; border-radius: 16px 0 12px 0; background: var(--b3-acc); color: var(--b3-ink); font-size: .8rem; font-weight: 700; letter-spacing: .04em; line-height: 1.2; }
+  .b3 .b3-bar-grp { display: grid; gap: 8px; padding: 0 8px 8px; border-radius: 0; background: rgba(255,106,26,.1); box-shadow: inset 0 0 0 2px var(--b3-acc); }
+  .b3 .b3-bar-tag { justify-self: start; margin: -1px 0 2px -8px; padding: .5rem .9rem; border-radius: 0; background: var(--b3-acc); color: var(--b3-ink); font-size: .8rem; font-weight: 700; letter-spacing: .04em; line-height: 1.2; }
   .b3 .b3-bar-grp .b3-bar-v { color: #ffb48a; }
 }
 
