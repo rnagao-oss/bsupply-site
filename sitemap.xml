@@ -121,11 +121,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bsupply.jp/job-authentication</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://bsupply.jp/job-craftsman</loc>
     <lastmod>2026-10-20</lastmod>
     <priority>0.6</priority>
@@ -137,7 +132,7 @@
   </url>
   <url>
     <loc>https://bsupply.jp/job-new-business</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
