@@ -549,7 +549,7 @@
     orbitIO.observe(orbitWrap);
   }
   /* 円をタップ→黒く反転→その事業の場所へ遷移 */
-  const NODE_DEST = { consulting: 'consulting', smebpo: 'sme-bpo', investment: 'investment', brandgrowth: 'brand-growth', oem: 'manufacturing' };
+  const NODE_DEST = { consulting: 'consulting', investment: 'investment', brandgrowth: 'brand-growth', oem: 'manufacturing' };
   document.querySelectorAll('.orbit-node').forEach((node) => {
     node.addEventListener('click', () => {
       node.classList.add('tapped');
